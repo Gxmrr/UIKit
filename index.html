@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI Kit — Tailwind CSS</title>
+<style>
+/*! tailwindcss v4.1.10 | MIT License | https://tailwindcss.com */
+@layer properties;
+:root, :host {
+  --color-black: #000;
+  --color-white: #fff;
+  --spacing: 0.25rem;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+}
+.absolute {
+  position: absolute;
+}
+.relative {
+  position: relative;
+}
+.top-\[37px\] {
+  top: 37px;
+}
+.top-\[40px\] {
+  top: 40px;
+}
+.top-\[44px\] {
+  top: 44px;
+}
+.top-\[90px\] {
+  top: 90px;
+}
+.top-\[103px\] {
+  top: 103px;
+}
+.top-\[108px\] {
+  top: 108px;
+}
+.top-\[119px\] {
+  top: 119px;
+}
+.top-\[164px\] {
+  top: 164px;
+}
+.top-\[166px\] {
+  top: 166px;
+}
+.top-\[171px\] {
+  top: 171px;
+}
+.top-\[208px\] {
+  top: 208px;
+}
+.top-\[261px\] {
+  top: 261px;
+}
+.top-\[317px\] {
+  top: 317px;
+}
+.top-\[335px\] {
+  top: 335px;
+}
+.top-\[337px\] {
+  top: 337px;
+}
+.top-\[343px\] {
+  top: 343px;
+}
+.top-\[344px\] {
+  top: 344px;
+}
+.top-\[364px\] {
+  top: 364px;
+}
+.bottom-\[11px\] {
+  bottom: 11px;
+}
+.left-0 {
+  left: calc(var(--spacing) * 0);
+}
+.left-\[55px\] {
+  left: 55px;
+}
+.left-\[57px\] {
+  left: 57px;
+}
+.left-\[68px\] {
+  left: 68px;
+}
+.left-\[93px\] {
+  left: 93px;
+}
+.left-\[230px\] {
+  left: 230px;
+}
+.left-\[258px\] {
+  left: 258px;
+}
+.left-\[286px\] {
+  left: 286px;
+}
+.left-\[314px\] {
+  left: 314px;
+}
+.left-\[346px\] {
+  left: 346px;
+}
+.left-\[464px\] {
+  left: 464px;
+}
+.left-\[493px\] {
+  left: 493px;
+}
+.left-\[495px\] {
+  left: 495px;
+}
+.left-\[567px\] {
+  left: 567px;
+}
+.left-\[587px\] {
+  left: 587px;
+}
+.left-\[616px\] {
+  left: 616px;
+}
+.left-\[649px\] {
+  left: 649px;
+}
+.left-\[826px\] {
+  left: 826px;
+}
+.m-0 {
+  margin: calc(var(--spacing) * 0);
+}
+.block {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.h-\[7px\] {
+  height: 7px;
+}
+.h-\[9px\] {
+  height: 9px;
+}
+.h-\[12px\] {
+  height: 12px;
+}
+.h-\[13px\] {
+  height: 13px;
+}
+.h-\[14px\] {
+  height: 14px;
+}
+.h-\[17px\] {
+  height: 17px;
+}
+.h-\[18px\] {
+  height: 18px;
+}
+.h-\[19px\] {
+  height: 19px;
+}
+.h-\[22px\] {
+  height: 22px;
+}
+.h-\[24px\] {
+  height: 24px;
+}
+.h-\[28px\] {
+  height: 28px;
+}
+.h-\[30px\] {
+  height: 30px;
+}
+.h-\[34px\] {
+  height: 34px;
+}
+.h-\[40px\] {
+  height: 40px;
+}
+.h-\[41px\] {
+  height: 41px;
+}
+.h-\[143px\] {
+  height: 143px;
+}
+.h-\[405px\] {
+  height: 405px;
+}
+.h-full {
+  height: 100%;
+}
+.w-\[7px\] {
+  width: 7px;
+}
+.w-\[17px\] {
+  width: 17px;
+}
+.w-\[18px\] {
+  width: 18px;
+}
+.w-\[19px\] {
+  width: 19px;
+}
+.w-\[22px\] {
+  width: 22px;
+}
+.w-\[24px\] {
+  width: 24px;
+}
+.w-\[28px\] {
+  width: 28px;
+}
+.w-\[30px\] {
+  width: 30px;
+}
+.w-\[34px\] {
+  width: 34px;
+}
+.w-\[37px\] {
+  width: 37px;
+}
+.w-\[41px\] {
+  width: 41px;
+}
+.w-\[56px\] {
+  width: 56px;
+}
+.w-\[57px\] {
+  width: 57px;
+}
+.w-\[75\%\] {
+  width: 75%;
+}
+.w-\[83px\] {
+  width: 83px;
+}
+.w-\[114px\] {
+  width: 114px;
+}
+.w-\[129px\] {
+  width: 129px;
+}
+.w-\[147px\] {
+  width: 147px;
+}
+.w-\[212px\] {
+  width: 212px;
+}
+.w-\[213px\] {
+  width: 213px;
+}
+.w-\[226px\] {
+  width: 226px;
+}
+.w-\[230px\] {
+  width: 230px;
+}
+.w-\[1085px\] {
+  width: 1085px;
+}
+.w-full {
+  width: 100%;
+}
+.appearance-none {
+  appearance: none;
+}
+.items-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.gap-\[5px\] {
+  gap: 5px;
+}
+.gap-\[7px\] {
+  gap: 7px;
+}
+.gap-\[8px\] {
+  gap: 8px;
+}
+.gap-\[10px\] {
+  gap: 10px;
+}
+.gap-\[11px\] {
+  gap: 11px;
+}
+.gap-\[12px\] {
+  gap: 12px;
+}
+.gap-\[13px\] {
+  gap: 13px;
+}
+.gap-\[24px\] {
+  gap: 24px;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.rounded-\[6px\] {
+  border-radius: 6px;
+}
+.rounded-\[7px\] {
+  border-radius: 7px;
+}
+.rounded-\[13px\] {
+  border-radius: 13px;
+}
+.rounded-\[15px\] {
+  border-radius: 15px;
+}
+.rounded-full {
+  border-radius: calc(infinity * 1px);
+}
+.border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+}
+.border-0 {
+  border-style: var(--tw-border-style);
+  border-width: 0px;
+}
+.border-\[\#222\] {
+  border-color: #222;
+}
+.border-\[\#888\] {
+  border-color: #888;
+}
+.border-white {
+  border-color: var(--color-white);
+}
+.bg-\[\#000000\] {
+  background-color: #000000;
+}
+.bg-\[\#008cff\] {
+  background-color: #008cff;
+}
+.bg-\[\#39e600\] {
+  background-color: #39e600;
+}
+.bg-\[\#595959\] {
+  background-color: #595959;
+}
+.bg-\[\#c6e0fb\] {
+  background-color: #c6e0fb;
+}
+.bg-\[\#d5d5d5\] {
+  background-color: #d5d5d5;
+}
+.bg-\[\#e5e5e5\] {
+  background-color: #e5e5e5;
+}
+.bg-\[\#e9e9e9\] {
+  background-color: #e9e9e9;
+}
+.bg-black {
+  background-color: var(--color-black);
+}
+.bg-transparent {
+  background-color: transparent;
+}
+.bg-white {
+  background-color: var(--color-white);
+}
+.p-\[2px\] {
+  padding: 2px;
+}
+.p-\[3px\] {
+  padding: 3px;
+}
+.px-\[4px\] {
+  padding-inline: 4px;
+}
+.px-\[10px\] {
+  padding-inline: 10px;
+}
+.px-\[11px\] {
+  padding-inline: 11px;
+}
+.px-\[12px\] {
+  padding-inline: 12px;
+}
+.px-\[13px\] {
+  padding-inline: 13px;
+}
+.px-\[14px\] {
+  padding-inline: 14px;
+}
+.py-\[9px\] {
+  padding-block: 9px;
+}
+.py-\[10px\] {
+  padding-block: 10px;
+}
+.text-center {
+  text-align: center;
+}
+.text-\[5px\] {
+  font-size: 5px;
+}
+.text-\[6px\] {
+  font-size: 6px;
+}
+.text-\[8px\] {
+  font-size: 8px;
+}
+.text-\[9px\] {
+  font-size: 9px;
+}
+.text-\[12px\] {
+  font-size: 12px;
+}
+.text-\[13px\] {
+  font-size: 13px;
+}
+.text-\[14px\] {
+  font-size: 14px;
+}
+.text-\[20px\] {
+  font-size: 20px;
+}
+.leading-\[12px\] {
+  --tw-leading: 12px;
+  line-height: 12px;
+}
+.font-bold {
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+}
+.font-medium {
+  --tw-font-weight: var(--font-weight-medium);
+  font-weight: var(--font-weight-medium);
+}
+.whitespace-nowrap {
+  white-space: nowrap;
+}
+.text-\[\#444\] {
+  color: #444;
+}
+.text-\[\#555\] {
+  color: #555;
+}
+.text-\[\#888\] {
+  color: #888;
+}
+.text-\[\#141414\] {
+  color: #141414;
+}
+.text-black {
+  color: var(--color-black);
+}
+.text-white {
+  color: var(--color-white);
+}
+.outline-none {
+  --tw-outline-style: none;
+  outline-style: none;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-border-style: solid;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+    }
+  }
+}
+
+/* Canvas: positions in reference pixels. The entire composition scales together. */
+:root{color-scheme:light;--blue:#008cff;--pale:#c6e0fb;--canvas:#817f80;font-family:'SF Pro Rounded',ui-rounded,'Arial Rounded MT Bold',Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--canvas);min-height:100vh;display:grid;place-items:center;color:#111}button,input,select{font:inherit}button{cursor:pointer;border:0;color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #b9e2ff;outline-offset:2px}button:active{filter:brightness(.9)}button:disabled{cursor:default;opacity:.55}input{min-width:0;border:0;outline:none;background:transparent}input::placeholder{color:#888;opacity:1}svg{display:block;flex-shrink:0} :where(.icon){width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round} .small-icon{width:10px;height:10px} .toggle[aria-checked=true]{background:var(--blue)}.toggle[aria-checked=true] .knob{transform:translateX(40px)}.knob{transition:transform .2s}.toggle{background:#a9a8ad;transition:background .2s}.radio{appearance:none;width:30px;height:30px;border-radius:50%;background:#44484a;cursor:pointer;margin:0}.radio:checked{background:var(--blue);border:2px solid #d8f0ff;box-shadow:0 0 0 1px #008cff}.check{appearance:none;margin:0;width:29px;height:29px;border-radius:5px;border:1.5px solid #333;background:white;cursor:pointer;display:grid;place-items:center}.check:checked,.check:indeterminate{border:2px solid #72b3e9}.check:checked::after{content:'';width:9px;height:15px;border:solid #4098d6;border-width:0 2px 2px 0;transform:rotate(40deg) translate(-1px,-2px)}.check:indeterminate::after{content:'';width:15px;height:2px;background:#4098d6}.range{appearance:none;width:114px;height:9px;border-radius:10px;background:linear-gradient(to right,var(--blue) 0 var(--value,62%),#e5e5e5 var(--value,62%) 100%);padding:0;margin:0;cursor:pointer}.range::-webkit-slider-thumb{appearance:none;background:var(--blue);width:22px;height:22px;border-radius:50%}.range::-moz-range-thumb{background:var(--blue);width:22px;height:22px;border:0;border-radius:50%}.seg[aria-selected=true]{background:var(--blue);color:white}.seg{border-radius:10px;background:transparent;color:#555;padding:0 5px;font-size:6px}.choice[aria-selected=true]{background:#c6e0fb;color:#17629d}.choice{display:block;width:100%;text-align:left;background:transparent;color:#333;padding:1px 4px;font-size:7px;line-height:11px}.spinner{border:1px solid #aabac9;border-top-color:#168cf7;border-radius:50%;animation:spin 1.2s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.menu-row{width:100%;display:flex;align-items:center;gap:4px;text-align:left;background:none;padding:0;color:#333;font-size:8px;line-height:18px}.menu-row:hover{color:var(--blue)}.edit{background:none;padding:0;color:#161616}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:white;padding:10px 18px;border-radius:12px;box-shadow:0 5px 25px #0002;font-size:13px;z-index:10}.toast[hidden]{display:none}.type-row{display:grid;grid-template-columns:154px 1fr;gap:4px;align-items:center;height:27px;white-space:nowrap}.type-row>span:first-child{text-align:right}.type-row small{font-size:4px;color:#dedcdc;font-weight:400}.date-field::-webkit-calendar-picker-indicator{opacity:0;position:absolute;right:2px;width:26px;cursor:pointer}.date-field{color:#777;font-size:13px;width:100%}.date-field:invalid{color:transparent}.date-field:invalid::before{content:'ДД.ММ.ГГГГ';color:#888;position:absolute;pointer-events:none}.date-field:focus:invalid{color:#777}.date-field:focus:invalid::before{display:none}.canvas{transform-origin:top left}.symbol-bank{position:absolute;width:0;height:0;overflow:hidden}
+</style>
+</head>
+<body>
+<svg class="symbol-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="m4 11 8-7 8 7v9H4zM9 20v-7h6v7"/></symbol>
+<symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="m3 12 9-5 9 5M12 7v7m0 0-5 8m5-8 5 8"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5M4 4l4 4m8 8 4 4M4 20l4-4m8-8 4-4"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="12" rx="2"/><path d="M15 8l6-6M17 12l6-6M6 13h1m3 0h1m3 0h1"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4m8-4v4M8 14h2m4 0h2m-8 3h2"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M5 17h14l-2-4V9a5 5 0 0 0-10 0v4zM10 20h4M3 7l2-3m16 3-2-3"/></symbol>
+<symbol id="exit" viewBox="0 0 24 24"><path d="M11 4H5v16h6m2-8h8m-3-3 3 3-3 3"/></symbol>
+<symbol id="run" viewBox="0 0 24 24"><circle cx="15" cy="4" r="2" fill="currentColor" stroke="none"/><path d="m10 8 4-2 4 5 4-1M14 7l-3 7 5 3-1 5M11 14l-5 4H2M10 8l-4 4-3-1" stroke-width="2.2"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+<div id="viewport" class="relative overflow-hidden">
+<main id="canvas" class="canvas relative w-[1085px] h-[405px]" aria-label="UI Kit">
+  <!-- Buttons -->
+  <button class="absolute left-[57px] top-[40px] w-[129px] h-[40px] rounded-full bg-[#008cff] text-white text-[20px] font-medium" data-toast="Нажата основная кнопка">КЛИК</button>
+  <button class="absolute left-[230px] top-[40px] w-[129px] h-[40px] rounded-full bg-[#c6e0fb] text-[#141414] text-[20px] font-medium" data-toast="Нажата дополнительная кнопка">КЛИК</button>
+  <!-- Search -->
+  <label class="absolute left-[57px] top-[103px] w-[213px] h-[40px] rounded-[6px] bg-white flex items-center gap-[8px] px-[10px] text-[#888]">
+    <span class="flex items-center justify-center rounded-full border border-[#888] w-[17px] h-[17px]"><svg class="icon small-icon"><use href="#search"/></svg></span><input type="search" class="w-full text-[12px]" placeholder="поиск" aria-label="Поиск">
+  </label>
+  <!-- Switches -->
+  <button role="switch" aria-label="Первый переключатель" aria-checked="true" class="toggle absolute left-[464px] top-[44px] w-[83px] h-[40px] rounded-full p-[3px]"><span class="knob block w-[34px] h-[34px] rounded-full bg-white"></span></button>
+  <button role="switch" aria-label="Второй переключатель" aria-checked="false" class="toggle absolute left-[567px] top-[44px] w-[83px] h-[40px] rounded-full p-[3px]"><span class="knob block w-[34px] h-[34px] rounded-full bg-white"></span></button>
+  <!-- Palette -->
+  <div class="absolute left-[286px] top-[108px] flex gap-[13px] items-center" aria-label="Палитра">
+    <button class="w-[30px] h-[30px] rounded-full bg-[#008cff]" data-color="#008cff" aria-label="Синий"></button><button class="w-[30px] h-[30px] rounded-full bg-[#000000]" data-color="#000000" aria-label="Чёрный"></button><button class="w-[30px] h-[30px] rounded-full bg-[#008cff]" data-color="#008cff" aria-label="Акцентный синий"></button><button class="w-[30px] h-[30px] rounded-full bg-[#595959]" data-color="#595959" aria-label="Тёмно-серый"></button><button class="w-[30px] h-[30px] rounded-full bg-[#c6e0fb]" data-color="#c6e0fb" aria-label="Голубой"></button><button class="w-[30px] h-[30px] rounded-full bg-white" data-color="#ffffff" aria-label="Белый"></button>
+  </div>
+  <!-- Icons -->
+  <nav class="absolute left-[68px] top-[166px] flex gap-[7px] text-white" aria-label="Иконки навигации">
+    <button class="bg-transparent border border-white w-[22px] h-[22px] flex items-center justify-center" aria-label="Главная" data-toast="Главная"><svg class="icon"><use href="#home"/></svg></button>
+    <button class="bg-transparent border border-white w-[22px] h-[22px] flex items-center justify-center" aria-label="Профиль" data-toast="Профиль"><svg class="icon"><use href="#person"/></svg></button>
+    <button class="bg-transparent border border-white w-[22px] h-[22px] flex items-center justify-center" aria-label="Поиск" id="searchShortcut"><svg class="icon"><use href="#search"/></svg></button>
+    <button class="bg-transparent border border-white w-[22px] h-[22px] flex items-center justify-center" aria-label="Настройки" data-toast="Настройки"><svg class="icon"><use href="#gear"/></svg></button>
+  </nav>
+  <!-- Inputs -->
+  <div class="absolute left-[55px] top-[208px] w-[212px] h-[40px] rounded-[7px] bg-white flex items-center justify-between px-[11px]">
+    <select aria-label="Выбрать пункт" class="appearance-none bg-transparent border-0 text-[#888] text-[13px] w-full outline-none"><option value="">Выбрать пункт</option><option>Вариант 1</option><option>Вариант 2</option></select><button class="edit" aria-label="Открыть список" id="selectShortcut"><svg class="icon w-[24px] h-[24px]"><use href="#edit"/></svg></button>
+  </div>
+  <label class="absolute left-[57px] top-[261px] w-[213px] h-[40px] rounded-[7px] bg-white flex items-center gap-[10px] px-[12px]">
+    <span class="flex items-center justify-center border border-[#222] rounded-full w-[17px] h-[17px]"><svg class="icon small-icon"><use href="#calendar"/></svg></span><input class="date-field" type="date" required aria-label="Дата"><svg class="icon w-[24px] h-[24px]"><use href="#edit"/></svg>
+  </label>
+  <!-- Profile menu -->
+  <section class="absolute left-[314px] top-[171px] w-[147px] h-[143px] rounded-[15px] bg-white px-[14px] py-[10px]" aria-label="Меню профиля">
+    <div class="flex items-center gap-[5px]"><span class="w-[28px] h-[28px] bg-black text-white rounded-full flex items-center justify-center"><svg class="icon w-[19px] h-[19px]"><use href="#run"/></svg></span><div><div class="text-[9px] font-medium leading-[12px]">•••••• ••••••</div><div class="text-[5px] text-[#888]">Пользователь</div></div></div>
+    <svg class="w-full h-[14px] text-black" viewBox="0 0 119 14" aria-hidden="true"><path d="M0 5l5 1 2-4 3 8 4-5 3 2 2-4 5 6 4-3 4 4 3-8 4 5 3-3 3 6 4-5 5 1 4 3 4-7 4 5 4 2 3-3 5 1 4-5 4 6 4-2 4 2 4-4 4 3 4-1 3 2 4-3 3 1" stroke="currentColor" stroke-width=".8" fill="none"/></svg>
+    <button class="menu-row" data-toast="Сообщения"><svg class="icon small-icon"><use href="#mail"/></svg>Сообщения</button><button class="menu-row" data-toast="Уведомления"><svg class="icon small-icon"><use href="#bell"/></svg>Уведомления</button><button class="menu-row" data-toast="Настройки"><svg class="icon small-icon"><use href="#gear"/></svg>Настройки</button><button class="menu-row" data-toast="Выход — демонстрация"><svg class="icon small-icon"><use href="#exit"/></svg>Выход</button>
+  </section>
+  <!-- Confirmation -->
+  <section class="absolute left-[493px] top-[164px] w-[226px] h-[143px] bg-white rounded-[13px] px-[13px] py-[9px]" aria-label="Подтверждение">
+    <h2 class="m-0 text-[9px] font-bold">Подтверждение</h2>
+    <div class="absolute left-[93px] top-[37px] w-[41px] h-[41px] rounded-full bg-[#39e600] text-white flex items-center justify-center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5L20 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <p id="confirmText" class="absolute left-0 top-[90px] w-full text-center text-[8px] m-0">Вы уверены, что хотите продолжить?</p>
+    <div class="absolute left-0 bottom-[11px] w-full flex justify-center gap-[11px]"><button class="rounded-full bg-[#d5d5d5] text-white w-[37px] h-[14px] text-[8px]" data-toast="Действие отменено">нет</button><button class="rounded-full bg-[#008cff] text-white w-[37px] h-[14px] text-[8px]" data-toast="Действие подтверждено">да</button></div>
+  </section>
+  <!-- Selection controls -->
+  <div class="absolute left-[258px] top-[343px] flex items-center gap-[12px]" role="radiogroup" aria-label="Радиокнопки"><input class="radio" type="radio" name="radio" aria-label="Первый вариант" checked><input class="radio" type="radio" name="radio" aria-label="Второй вариант"></div>
+  <div class="absolute left-[346px] top-[344px] flex items-center gap-[24px]"><input type="checkbox" class="check" aria-label="Выбранный флажок" checked><input type="checkbox" class="check" aria-label="Пустой флажок"><input type="checkbox" class="check" id="mixed" aria-label="Частично выбранный флажок"></div>
+  <!-- Slider and progress -->
+  <input class="range absolute left-[495px] top-[337px]" type="range" min="0" max="100" value="62" aria-label="Ползунок">
+  <div class="absolute left-[495px] top-[364px] w-[114px] h-[9px] rounded-full bg-[#e5e5e5] overflow-hidden" role="progressbar" aria-label="Загрузка" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="w-[75%] h-full rounded-full bg-[#008cff] flex justify-center items-center text-white text-[6px]">75%</div></div>
+  <!-- Segmented control and loader -->
+  <div class="absolute left-[587px] top-[317px] w-[56px] h-[13px] rounded-full bg-white p-[2px] flex items-center" role="tablist" aria-label="Фильтр"><button class="seg" role="tab" aria-selected="true">Все</button><button class="seg" role="tab" aria-selected="false">Новые</button></div>
+  <div class="spinner absolute left-[616px] top-[335px] w-[18px] h-[18px]" role="status" aria-label="Загрузка"></div>
+  <!-- Open dropdown -->
+  <div class="absolute left-[649px] top-[337px] w-[57px] rounded-[6px] bg-[#e9e9e9] overflow-hidden" aria-label="Выпадающий список">
+    <button id="dropdownToggle" class="whitespace-nowrap flex items-center justify-between w-full px-[4px] bg-transparent text-[6px] h-[12px]" aria-expanded="true" aria-controls="options"><span>Выбрать пункт</span><svg class="icon w-[7px] h-[7px]" style="transform:rotate(180deg)"><use href="#chevron"/></svg></button>
+    <div id="options" role="listbox"><button role="option" class="choice" aria-selected="true">Вариант 1</button><button role="option" class="choice" aria-selected="false">Вариант 2</button></div>
+  </div>
+  <!-- Typography specimens. Font sizes approximate the visible reference. -->
+  <section class="absolute left-[826px] top-[119px] w-[230px]" aria-label="Типографика">
+    <div class="type-row"><span class="text-[8px] font-medium text-white">Aa Бб Вв</span><small>— SF Pro Rounded · 8 PX</small></div>
+    <div class="type-row"><span class="text-[9px] font-bold">Подтверждение</span><small>— SF Pro Rounded · 9 PX</small></div>
+    <div class="type-row"><span class="text-[20px] font-medium text-white">КЛИК</span><small>— SF Pro Rounded · 20 PX</small></div>
+    <div class="type-row"><span class="text-[8px]">Сообщения</span><small>— SF Pro Rounded · 8 PX</small></div>
+    <div class="type-row"><span class="text-[14px] text-[#444]">Выбрать пункт</span><small>— SF Pro Rounded · 14 PX</small></div>
+    <div class="type-row"><span class="text-[8px]">Вы уверены, что хотите продолжить?</span><small>— SF Pro Rounded · 8 PX</small></div>
+    <div class="type-row"><span class="text-[5px] text-[#555]">Пользователь</span><small>— SF Pro Rounded · 5 PX</small></div>
+  </section>
+</main>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<script>
+const $=(selector,root=document)=>root.querySelector(selector);
+const $$=(selector,root=document)=>[...root.querySelectorAll(selector)];
+const canvas=$('#canvas'),viewport=$('#viewport');
+function resize(){const scale=Math.min(innerWidth/1085,innerHeight/405);viewport.style.width=1085*scale+'px';viewport.style.height=405*scale+'px';canvas.style.transform=`scale(${scale})`;}window.addEventListener('resize',resize);resize();
+let toastTimer;function notify(message){const toast=$('#toast');toast.textContent=message;toast.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.hidden=true,2200);}
+$$('[data-toast]').forEach(button=>button.addEventListener('click',()=>notify(button.dataset.toast)));
+$$('[role="switch"]').forEach(button=>button.addEventListener('click',()=>button.setAttribute('aria-checked',button.getAttribute('aria-checked')!=='true')));
+$$('[data-color]').forEach(button=>button.addEventListener('click',async()=>{const color=button.dataset.color;try{await navigator.clipboard.writeText(color);notify('Скопировано: '+color);}catch{notify(color);}}));
+$('#searchShortcut').addEventListener('click',()=>$('input[type="search"]').focus());
+$('#selectShortcut').addEventListener('click',()=>{const select=$('select');select.focus();try{select.showPicker();}catch{}});
+$('#mixed').indeterminate=true;
+$('.range').addEventListener('input',event=>event.target.style.setProperty('--value',event.target.value+'%'));
+$$('.seg').forEach(button=>button.addEventListener('click',()=>{$$('.seg').forEach(tab=>tab.setAttribute('aria-selected',tab===button));}));
+$('#dropdownToggle').addEventListener('click',()=>{const button=$('#dropdownToggle'),open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',!open);$('#options').hidden=open;$('svg',button).style.transform=open?'none':'rotate(180deg)';});
+$$('.choice').forEach(button=>button.addEventListener('click',()=>{$$('.choice').forEach(choice=>choice.setAttribute('aria-selected',choice===button));notify(button.textContent);}));
+</script>
+</body>
+</html>
